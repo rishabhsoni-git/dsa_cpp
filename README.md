@@ -31,21 +31,49 @@ The goal is not just to solve problems, but to understand **how and why** differ
 ```text
 dsa_cpp/
 ├── README.md
-├── cpp_basics/                 # C++ syntax and core language concepts
-├── stl/                        # Standard Template Library examples
+├── cpp_basics/
+│   ├── README.md
+│   ├── 01_Basic_Structure.cpp
+│   ├── 02_Input_Output.cpp
+│   ├── 03_Variables_DataTypes.cpp
+│   ├── 04_Operators.cpp
+│   ├── 05_Conditional_statements.cpp
+│   ├── 06_Loops.cpp
+│   ├── 07_Functions.cpp
+│   ├── 08_Patterns.cpp
+│   ├── 09_Arrays.cpp
+│   ├── 10_Strings.cpp
+│   ├── 11_Pointers.cpp
+│   ├── 12_References.cpp
+│   └── 13_Structures.cpp
+├── stl/
+│   ├── README.md
+│   └── vector.cpp
 ├── data_structures/
+│   ├── README.md
 │   └── arrays/
-│       ├── basics/              # Traversal, insertion, deletion, search
-│       └── problems/            # Array problem-solving patterns
+│       ├── README.md
+│       ├── array_operations.cpp
+│       ├── basics/
+│       │   ├── deletion.cpp
+│       │   ├── insertion.cpp
+│       │   ├── linear_search.cpp
+│       │   └── traversal.cpp
+│       └── problems/
+│           ├── majority_element.cpp
+│           ├── maximum_subarray_sum.cpp
+│           └── pair_sum.cpp
 └── algorithms/
-        └── bit_manipulation/        # Binary representation and operations
+    ├── README.md
+    └── bit_manipulation/
+        └── binary_system.cpp
 ```
 
 Each `.cpp` file is a standalone learning example with its own `main()` function.
 Compile one file at a time; the examples are not intended to be linked into one
 executable.
 
-### Build an example
+### How to Use Code
 
 Requires a C++17 compiler such as GCC or Clang:
 
@@ -53,6 +81,8 @@ Requires a C++17 compiler such as GCC or Clang:
 g++ -std=c++17 -Wall -Wextra -pedantic cpp_basics/02_Input_Output.cpp -o input_output
 ./input_output
 ```
+
+You can also copy code, paste it into an online C++ compiler, and run it to learn and try the technique.
 
 Replace the source path and output name to run a different example. Programs that
 request input will prompt in the terminal.
