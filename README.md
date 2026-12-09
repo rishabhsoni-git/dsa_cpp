@@ -63,7 +63,7 @@ request input will prompt in the terminal.
 
 | Topic               | Status         |
 | ------------------- | -------------- |
-| C++ Basics          | 🔄 In Progress |
+| C++ Basics          | ✅ Completed   |
 | STL                 | 🔄 In Progress |
 | Arrays              | 🔄 In Progress |
 | Bit Manipulation    | 🔄 In Progress |
